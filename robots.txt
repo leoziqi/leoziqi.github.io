@@ -1,9 +1,3 @@
 User-agent: *
 Allow: /
-
-# Sitemap location (update with your actual domain)
-Sitemap: https://yourwebsite.com/sitemap.xml
-
-# Optional: Disallow specific directories if needed
-# Disallow: /private/
-# Disallow: /drafts/
+Sitemap: https://leoziqi.github.io/sitemap.xml
