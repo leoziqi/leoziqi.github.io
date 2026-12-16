@@ -15,25 +15,41 @@
   <div id="site-nav"></div>
   <main class="page-shell">
     <h1 class="page-title">Research</h1>
-    <p class="page-intro">My current research spans data-driven forecasting for energy systems and a separate final-year project on electromagnetic information leakage. Renewable energy forecasting and power systems are my primary academic interests.</p>
-
+    <p class="page-intro">My main research interest is renewable energy forecasting for power system operations. I am also working on a final-year project on electromagnetic information leakage.</p>
     <section class="section">
-      <h2 class="section-heading">Current Research</h2>
-
+      <h2 class="section-heading">Current research</h2>
       <article class="entry">
         <h3 class="entry-title">Weather-Aware Multi-Site Forecasting of Renewable Energy Generation and Electrical Load Using Deep Learning</h3>
-        <div class="entry-meta">NUS Undergraduate Research Opportunities Programme (UROP) · 2026–Present</div>
-        <p>Accurate renewable-generation and load forecasting depends not only on model choice, but also on weather variability, seasonal effects, site-specific operating conditions, and the amount and structure of available data. This project investigates how forecasting performance changes across sites, seasons, weather conditions, operating regimes, and dataset sizes.</p>
-        <p>The study compares plant-specific and pooled models as well as transfer-learning strategies. Persistence benchmarks, XGBoost, recurrent neural networks, and selected deep-learning architectures are evaluated with particular attention to cross-site generalization, robustness, limited historical data at newly deployed sites, and changing weather or operating regimes. The broader goal is to better understand the data requirements and transferability of forecasting models for renewable generation and electrical load.</p>
-        <p class="supervisor"><em>Supervised by Prof. Dipti Srinivasan.</em></p>
+        <div class="entry-meta">NUS Undergraduate Research Opportunities Programme (UROP) · Aug 2026 to present · Singapore</div>
+        <p>I examined the predictive value of changes in 21 × 21-pixel satellite spatial means through incremental feature comparisons. In Area 1, adding these changes reduced one-hour <strong>MAE by 8.12% and RMSE by 5.46%</strong> relative to a Ridge baseline that included current 21 × 21-pixel spatial means. I evaluated the gains using five chronological folds and moving-block bootstrap.</p>
+        <p>I implemented SUNSET CNN on SKIPP’D sky-image/PV data and benchmarked LSTM, Informer, and Transformer models on SolarCube across prediction horizons.</p>
+        <p><strong>Current work:</strong> I identified incomplete satellite coverage in SolarCube and am developing missing-data reconstruction, noise-handling, and quality-control methods for further cross-site deep-learning experiments.</p>
+        <p class="supervisor"><strong>Supervisor:</strong> Prof. Dipti Srinivasan</p>
       </article>
 
       <article class="entry">
         <h3 class="entry-title">AI-Based Display Information Reconstruction from Invisible Electromagnetic Leakage Signals</h3>
-        <div class="entry-meta">NUS Final Year Project (FYP) · 2026–Present</div>
-        <p>This project investigates unintended electromagnetic emissions from electronic display systems and methods for recovering visual information from measured EM signals. Current work includes understanding the signal-acquisition and processing pipeline, studying signal-to-image reconstruction methods, and comparing conventional and AI-based approaches to reconstruction.</p>
-        <p>Evaluation considers multiple levels of reconstruction quality: signal characteristics such as SNR and spectral components, image-level fidelity using measures such as PSNR and SSIM, and information-level recovery through OCR or character-recognition performance. The project is currently focused on establishing suitable reconstruction and evaluation methodologies rather than claiming a new reconstruction result.</p>
-        <p class="supervisor"><em>Supervised by Dr. Zhenyu Zhao.</em></p>
+        <div class="entry-meta">NUS Final Year Project (FYP) · Aug 2026 to present · Singapore</div>
+        <p>I implemented and evaluated Autoencoder and DRUNet models for TEMPEST display-image reconstruction using PSNR, SSIM, Edge-Jaccard, character error rate (CER), and word error rate (WER).</p>
+        <p>After training DRUNet for 200 epochs, <strong>CER decreased by 5.96 and 4.79 percentage points</strong> and <strong>WER by 4.00 and 6.40 percentage points</strong> on the synthetic and captured Deep-TEMPEST datasets, respectively, compared with published results. PSNR, SSIM, and Edge-Jaccard scores were also higher.</p>
+        <p><strong>Current work:</strong> I am investigating poorly reconstructed images, including horizontal black bands that increase CER, and developing changes to the architecture and training loss, including possible attention-based mechanisms.</p>
+        <p class="supervisor"><strong>Supervisor:</strong> Dr. Zhenyu Zhao</p>
+      </article>
+    </section>
+    <section class="section">
+      <h2 class="section-heading">Previous research experience</h2>
+      <article class="entry">
+        <h3 class="entry-title">Undergraduate Research Assistant</h3>
+        <div class="entry-meta">The University of Texas at Austin · Aug 2025 to Dec 2025 · Austin, TX</div>
+        <p>I adapted a Unity-based robot-navigation testbed with video tracking, trajectory overlays, and experiment playback to inspect motion across <strong>20+ navigation trials</strong>.</p>
+        <p>I compared video tracking and sensor logs with commanded motion to investigate differences between expected and observed behavior, and documented hardware and software issues during repeated trials.</p>
+        <p class="supervisor"><strong>Supervisor:</strong> Prof. Fangzhou Xia</p>
+      </article>
+
+      <article class="entry">
+        <h3 class="entry-title">Undergraduate Research Experience (UREx)</h3>
+        <div class="entry-meta">National University of Singapore, Formula SAE · Aug 2024 to Dec 2024 · Singapore</div>
+        <p>I designed and built a portable EV-charger enclosure using SolidWorks, reducing enclosure volume by <strong>approximately 33%</strong>. The enclosure incorporated a Battery Management System and an Emergency Stop mechanism.</p>
       </article>
     </section>
   </main>
