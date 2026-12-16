@@ -41,7 +41,7 @@
 
   <meta
     property="og:image"
-    content="https://leoziqi.github.io/figures/profile.png"
+    content="https://leoziqi.github.io/photos/nus-headshot-2025.jpeg"
   >
 
   <link
@@ -55,29 +55,7 @@
     type="image/svg+xml"
   >
 
-  <style>
-    .visitors-section {
-      margin-top: 3rem;
-    }
 
-    .visitor-greeting {
-      margin-top: 0.75rem;
-      margin-bottom: 1.5rem;
-      color: #4b5563;
-      line-height: 1.7;
-    }
-
-    .visitor-map {
-      text-align: center;
-      overflow: hidden;
-      margin-top: 1.25rem;
-    }
-
-    .visitor-map img {
-      max-width: 100%;
-      height: auto;
-    }
-  </style>
 
 </head>
 
@@ -102,7 +80,7 @@
             style="
               font-size: .62em;
               font-weight: 400;
-              color: #6b7280;
+              color: var(--muted);
               white-space: nowrap;
             "
           >
@@ -110,33 +88,11 @@
           </span>
         </h1>
 
-        <div class="hero-subtitle">
-          Senior in Electrical Engineering · National University of Singapore
-        </div>
+        <p>Greetings! My name is Ziqi Li, a senior Electrical Engineering undergraduate at the <strong>National University of Singapore (NUS)</strong>.</p>
 
-        <p>
-          I am a senior studying Electrical Engineering at the
-          <a
-            href="https://www.nus.edu.sg/"
-            target="_blank"
-            rel="noopener"
-          >
-            National University of Singapore
-          </a>.
-          My current interests lie in
-          <strong>renewable energy forecasting</strong>,
-          <strong>power and energy systems</strong>,
-          and
-          <strong>data-driven methods for energy applications</strong>.
-        </p>
+        <p>My research interests lie in <strong>power and energy systems</strong>, <strong>renewable energy forecasting</strong>, and <strong>machine learning for energy systems</strong>. I am fortunate to be working under the supervision of <strong>Prof. Dipti Srinivasan</strong> at NUS, where my current research focuses on weather-aware multi-site renewable energy forecasting. I am particularly interested in understanding when improvements in forecasting accuracy translate into better decisions in power system operations.</p>
 
-        <p>
-          My current work examines renewable generation and electrical-load
-          forecasting across different sites, weather conditions, and data
-          regimes. I am especially interested in how forecasting methods can
-          generalize reliably enough to support renewable integration and
-          power-system operation.
-        </p>
+        <p>I am a recipient of the <strong>Science &amp; Technology Scholarship</strong> and expect to graduate in May 2027 with <strong>Honours (Highest Distinction)</strong>.</p>
 
         <div class="hero-links">
 
@@ -169,15 +125,11 @@
       </div>
 
 
-      <div class="profile-photo-wrap">
-
-        <img
-          class="profile-photo"
-          src="figures/profile.png"
-          alt="Portrait of Ziqi Li"
-        >
-
-      </div>
+      <figure class="profile-photo-wrap">
+        <img class="profile-photo" src="photos/nus-headshot-2025.jpeg"
+             width="1279" height="1919" alt="Headshot, National University of Singapore (2025)">
+        <figcaption>Headshot, National University of Singapore (2025)</figcaption>
+      </figure>
 
     </section>
 
@@ -187,40 +139,35 @@
     <section class="section">
 
       <h2 class="section-heading">
-        Research Interests
+        Research interests
       </h2>
 
       <div class="interest-list">
-
-        <div>
-          <strong>Renewable Energy Forecasting</strong>
-          — solar and wind forecasting, weather-aware prediction,
-          time-series modeling
-        </div>
-
-        <div>
-          <strong>Power &amp; Energy Systems</strong>
-          — renewable integration, grid planning and operation,
-          data-driven power-system analysis
-        </div>
-
-        <div>
-          <strong>Machine Learning for Energy Systems</strong>
-          — deep learning, robustness, transfer learning,
-          cross-site generalization
-        </div>
-
+        <div><strong>Renewable energy forecasting:</strong> Solar and wind forecasting, weather-aware prediction, and time-series modeling.</div>
+        <div><strong>Power and energy systems:</strong> Renewable integration, power system planning, and operations.</div>
+        <div><strong>Machine learning for energy systems:</strong> Data-driven forecasting, robustness, and cross-site generalization.</div>
+        <div><strong>Smart grids:</strong> Data-driven methods for grid planning and operation.</div>
       </div>
 
     </section>
 
 
 
+    <!-- What I am working on -->
+    <section class="section">
+      <h2 class="section-heading">What I'm working on</h2>
+      <ul class="working-list">
+        <li><strong>Weather-aware multi-site renewable energy forecasting</strong> using satellite observations and machine learning.</li>
+        <li><strong>AI-based display information reconstruction</strong> from electromagnetic leakage signals.</li>
+        <li>Preparing for my <strong>graduate school applications</strong> in electrical energy systems.</li>
+      </ul>
+    </section>
+
     <!-- Current Research -->
     <section class="section">
 
       <h2 class="section-heading">
-        Current Research
+        Current research
       </h2>
 
 
@@ -233,21 +180,14 @@
 
         <div class="entry-meta">
           NUS Undergraduate Research Opportunities Programme (UROP)
-          · 2026–Present
+          · Aug 2026 to present
         </div>
 
         <p>
-          This project examines how forecasting performance changes across
-          sites, seasons, weather conditions, operating regimes, and levels
-          of data availability, with an emphasis on cross-site
-          generalization and robustness.
+          Adding changes in 21 × 21-pixel satellite spatial means reduced Area 1 one-hour <strong>MAE by 8.12% and RMSE by 5.46%</strong> relative to a Ridge baseline that included current 21 × 21-pixel spatial means. I am now working on incomplete satellite observations and cross-site forecasting.
         </p>
 
-        <p class="supervisor">
-          <em>
-            Supervised by Prof. Dipti Srinivasan.
-          </em>
-        </p>
+        <p class="supervisor"><strong>Supervisor:</strong> Prof. Dipti Srinivasan</p>
 
       </article>
 
@@ -260,20 +200,14 @@
         </h3>
 
         <div class="entry-meta">
-          NUS Final Year Project (FYP) · 2026–Present
+          NUS Final Year Project (FYP) · Aug 2026 to present
         </div>
 
         <p>
-          This project studies electromagnetic side-channel leakage from
-          electronic displays and AI-based methods for reconstructing visual
-          information from measured EM signals.
+          I evaluate deep-learning methods for display-image reconstruction from electromagnetic leakage, using image-quality and text-recognition metrics.
         </p>
 
-        <p class="supervisor">
-          <em>
-            Supervised by Dr. Zhenyu Zhao.
-          </em>
-        </p>
+        <p class="supervisor"><strong>Supervisor:</strong> Dr. Zhenyu Zhao</p>
 
       </article>
 
@@ -289,24 +223,35 @@
 
 
 
+    <!-- Questions I ask myself -->
+    <section class="section">
+      <h2 class="section-heading">Questions I ask myself</h2>
+      <ul class="working-list">
+        <li>Does a more accurate renewable energy forecast necessarily lead to better power system operating decisions?</li>
+        <li>When does learning from other sites improve local renewable energy forecasts?</li>
+        <li>Which missing satellite observations matter most for forecasting reliability?</li>
+        <li>When does the dependence between forecast errors across renewable generation sites affect reserve scheduling?</li>
+      </ul>
+      <a class="more-link" href="questions.html">Read my reflections →</a>
+    </section>
+
     <!-- Selected Work -->
     <section class="section">
 
       <h2 class="section-heading">
-        Selected Work
+        Selected work
       </h2>
 
 
       <article class="entry">
 
         <h3 class="entry-title">
-          Short-Term Solar and Wind Energy Forecasting Using Machine Learning
-          and Deep Learning
+          Short-Term Solar and Wind Energy Forecasting Using ML/DL
         </h3>
 
         <div class="entry-meta">
           EE4511 Course Project · National University of Singapore
-          · Jan–Apr 2026
+          · Jan 2026 to Apr 2026
         </div>
 
         <p>
@@ -319,19 +264,23 @@
 
 
       <article class="entry">
+        <h3 class="entry-title">Transmission Network Expansion for 600 MW Wind Integration</h3>
+        <div class="entry-meta">ECE369 Course Project · The University of Texas at Austin · Oct 2025 to Dec 2025</div>
+        <p>Designed a 161 kV transmission expansion plan that resolved <strong>128 identified N-1 violations</strong> in the modeled network and eliminated the identified thermal overloads.</p>
+      </article>
+
+      <article class="entry">
 
         <h3 class="entry-title">
-          Electrical &amp; Automation Intern
+          Electrical and Automation Intern
         </h3>
 
         <div class="entry-meta">
-          Nestlé / Wyeth Nutrition · Singapore · May–Aug 2026
+          Nestlé Tuas (Wyeth Nutrition) · May 2026 to Aug 2026 · Singapore
         </div>
 
         <p>
-          Worked on plant energy-data analysis and Power BI engineering
-          reporting, alongside Python-based workflows for time-series
-          validation and equipment-level analysis.
+          Developed a Python pipeline for electricity meter data and analyzed historical consumption to identify abnormal usage and potential energy savings.
         </p>
 
       </article>
@@ -350,93 +299,73 @@
         class="more-link"
         href="experience.html"
       >
-        Experience →
+        Experience &amp; skills →
       </a>
 
     </section>
 
 
 
+    <!-- Teaching -->
+    <section class="section">
+      <h2 class="section-heading">Teaching</h2>
+      <p class="teaching-quote">“I want to get better at making myself unnecessary.”</p>
+      <p>As a teaching assistant for <strong>IE5506 Portfolio Optimization and Engineering</strong> at NUS, I facilitated Python labs and prepared reusable examples so students could understand and adapt algorithms on their own.</p>
+      <a class="more-link" href="experience.html#teaching">More about teaching →</a>
+    </section>
+
     <!-- Beyond Academics -->
     <section class="section beyond-section">
 
       <h2 class="section-heading">
-        Beyond Academics
+        Beyond academics
       </h2>
 
-      <p class="beyond-copy">
-        Beyond academics, I enjoy classic and vintage cars, aviation,
-        photography, and traveling. I especially enjoy discovering older
-        automobiles and aircraft, and exploring new places around the world
-        whenever I have the chance.
-      </p>
-
-
-      <div
-        class="photo-grid"
-        aria-label="Personal interests"
-      >
-
-
-        <figure class="interest-photo">
-
-          <img
-            src="figures/travel.png"
-            alt="Ziqi Li while traveling in the mountains"
-          >
-
-          <figcaption>
-            Travel &amp; photography
-          </figcaption>
-
-        </figure>
-
-
-        <figure class="interest-photo">
-
-          <img
-            src="figures/classic-car.png"
-            alt="Ziqi Li with a vintage Chevrolet truck"
-          >
-
-          <figcaption>
-            Classic cars
-          </figcaption>
-
-        </figure>
-
-
-      </div>
-
+      <p class="beyond-copy">Beyond academics, I enjoy classic cars, aviation, photography, and traveling.</p>
+      <div class="photo-grid home-gallery" aria-label="Photographs, newest first">
+      <figure class="interest-photo">
+        <a class="photo-open" href="photos/porsche-956-2026.jpeg" data-caption="Porsche 956, Changi Airport, Singapore (2026)">
+          <img src="photos/porsche-956-2026.jpeg" width="1152" height="1536" alt="Porsche 956, Changi Airport, Singapore (2026)" loading="lazy">
+        </a>
+        <figcaption>Porsche 956, Changi Airport, Singapore (2026)</figcaption>
+      </figure>
+      <figure class="interest-photo">
+        <a class="photo-open" href="photos/palomar-mountain-2025.jpeg" data-caption="Palomar Mountain, San Diego, CA (2025)">
+          <img src="photos/palomar-mountain-2025.jpeg" width="1536" height="1070" alt="Palomar Mountain, San Diego, CA (2025)" loading="lazy">
+        </a>
+        <figcaption>Palomar Mountain, San Diego, CA (2025)</figcaption>
+      </figure>
+      <figure class="interest-photo">
+        <a class="photo-open" href="photos/santa-monica-sunset-2025.jpeg" data-caption="Sunset at Santa Monica Beach, Santa Monica, CA (2025)">
+          <img src="photos/santa-monica-sunset-2025.jpeg" width="1536" height="1017" alt="Sunset at Santa Monica Beach, Santa Monica, CA (2025)" loading="lazy">
+        </a>
+        <figcaption>Sunset at Santa Monica Beach, Santa Monica, CA (2025)</figcaption>
+      </figure>
+      <figure class="interest-photo">
+        <a class="photo-open" href="photos/texas-state-capitol-2025.jpeg" data-caption="Texas State Capitol, Austin, TX (2025)">
+          <img src="photos/texas-state-capitol-2025.jpeg" width="1147" height="1536" alt="Texas State Capitol, Austin, TX (2025)" loading="lazy">
+        </a>
+        <figcaption>Texas State Capitol, Austin, TX (2025)</figcaption>
+      </figure>
+      <figure class="interest-photo">
+        <a class="photo-open" href="photos/chevrolet-3100-2023.jpeg" data-caption="1957 Chevrolet 3100, Bangkok, Thailand (2023)">
+          <img src="photos/chevrolet-3100-2023.jpeg" width="1152" height="1536" alt="1957 Chevrolet 3100, Bangkok, Thailand (2023)" loading="lazy">
+        </a>
+        <figcaption>1957 Chevrolet 3100, Bangkok, Thailand (2023)</figcaption>
+      </figure>
+    </div>
+      <a class="more-link" href="photography.html">Photography →</a>
     </section>
 
-
-
-    <!-- Greetings / Visitor Map -->
-    <section class="section visitors-section">
-
-      <h2 class="section-heading">
-        Greetings
-      </h2>
-
-      <p class="visitor-greeting">
-        Thanks for stopping by! It is always nice to see visitors from
-        different parts of the world.
-      </p>
-
-
-      <div class="visitor-map">
-
-        <script
-          type="text/javascript"
-          id="mapmyvisitors"
-          src="https://mapmyvisitors.com/map.js?d=d3E-WRCBDZOWgGJStMUA3C1mE4NU1vWsVscJ5btmKH0&cl=ffffff&w=a">
-        </script>
-
-      </div>
-
-    </section>
-
+    <!-- Original visitor tracking widget retained without displaying the map. -->
+    <div class="visitor-tracking" hidden aria-hidden="true">
+      <script>
+        // Keep the original visitor count on the production site only.
+        if (location.hostname === 'leoziqi.github.io') {
+          document.write('<script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=d3E-WRCBDZOWgGJStMUA3C1mE4NU1vWsVscJ5btmKH0&amp;cl=ffffff&amp;w=a"><\/script>');
+        }
+      </script>
+    </div>
 
   </main>
 
@@ -448,6 +377,7 @@
 
   <!-- Site Navigation / Footer Script -->
   <script src="site-shell.js"></script>
+  <script src="gallery.js"></script>
 
 
 </body>

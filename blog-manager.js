@@ -160,9 +160,8 @@ class BlogManager {
     if (this.posts.length === 0) {
       container.innerHTML = `
         <li class="coming-soon">
-          <h2>Coming Soon!</h2>
-          <p>I'm working on some interesting blog posts about my research and experiences in AI and NLP.</p>
-          <p>Check back soon for updates!</p>
+          <p>No posts have been published yet.</p>
+          
         </li>
       `;
       return;
