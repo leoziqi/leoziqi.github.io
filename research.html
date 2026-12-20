@@ -15,38 +15,39 @@
   <div id="site-nav"></div>
   <main class="page-shell">
     <h1 class="page-title">Research</h1>
-    <p class="page-intro">My main research interest is renewable energy forecasting for power system operations. I am also working on a final-year project on electromagnetic information leakage.</p>
-    <section class="section">
+    <p class="page-intro">My interest in power systems took shape during my exchange at UT Austin. Through <a href="projects.html#wind-integration">ECE369 Power Systems Engineering</a>, taught by Prof. Hao Zhu, I learned how network constraints affect renewable energy integration. Back at NUS, an <a href="projects.html#renewable-forecasting">EE4511 forecasting project</a> led me to ask what information makes a forecast more reliable. My UROP grew out of that question. I now want to understand when better forecasts lead to better power system decisions.</p>
+    <section class="section" id="current-research">
       <h2 class="section-heading">Current research</h2>
-      <article class="entry">
+      <article class="entry" id="urop">
         <h3 class="entry-title">Weather-Aware Multi-Site Forecasting of Renewable Energy Generation and Electrical Load Using Deep Learning</h3>
         <div class="entry-meta">NUS Undergraduate Research Opportunities Programme (UROP) · Aug 2026 to present · Singapore</div>
-        <p>I examined the predictive value of changes in 21 × 21-pixel satellite spatial means through incremental feature comparisons. In Area 1, adding these changes reduced one-hour <strong>MAE by 8.12% and RMSE by 5.46%</strong> relative to a Ridge baseline that included current 21 × 21-pixel spatial means. I evaluated the gains using five chronological folds and moving-block bootstrap.</p>
-        <p>I implemented SUNSET CNN on SKIPP’D sky-image/PV data and benchmarked LSTM, Informer, and Transformer models on SolarCube across prediction horizons.</p>
-        <p><strong>Current work:</strong> I identified incomplete satellite coverage in SolarCube and am developing missing-data reconstruction, noise-handling, and quality-control methods for further cross-site deep-learning experiments.</p>
+        <p><strong>Research question:</strong> When does spatial information from satellite observations improve forecasts beyond what recent irradiance history can provide? Using Ridge regression on SolarCube, I compared feature sets incrementally to examine spatial means, variability, and their changes over time. I also varied the neighborhood size to see how the value of spatial information changed with the forecasting horizon.</p>
+        <p><strong>Findings:</strong> In Area 1, adding recent changes in 21 × 21-pixel spatial means reduced <strong>MAE by 8.12% and RMSE by 5.46%</strong> at the 60-minute horizon, relative to a Ridge baseline that already included current 21 × 21-pixel static spatial means. I checked these gains across five chronological validation windows using matched timestamps and moving-block bootstrap with several block lengths. In Area 2, the same feature addition reduced <strong>MAE by 3.19% and RMSE by 2.07%</strong> at the 120-minute horizon. At 60 minutes, however, both errors increased slightly.</p>
+        <p>I also implemented SUNSET CNN on SKIPP’D sky-image/PV data and compared LSTM, Informer, and Transformer models on SolarCube at different forecasting horizons.</p>
+        <p><strong>Limitations and current work:</strong> Incomplete surface solar radiation (SSR) observations in Areas 8 and 18 did not meet the feature validity criteria, so I could not complete those comparisons. I am now working on missing-data reconstruction, noise handling, and quality control before extending the experiments to more sites and testing the same features in nonlinear models. The results from the two areas do not yet establish whether the gains generalize to other locations.</p>
         <p class="supervisor"><strong>Supervisor:</strong> Prof. Dipti Srinivasan</p>
       </article>
 
-      <article class="entry">
+      <article class="entry" id="fyp">
         <h3 class="entry-title">AI-Based Display Information Reconstruction from Invisible Electromagnetic Leakage Signals</h3>
         <div class="entry-meta">NUS Final Year Project (FYP) · Aug 2026 to present · Singapore</div>
-        <p>I implemented and evaluated Autoencoder and DRUNet models for TEMPEST display-image reconstruction using PSNR, SSIM, Edge-Jaccard, character error rate (CER), and word error rate (WER).</p>
-        <p>After training DRUNet for 200 epochs, <strong>CER decreased by 5.96 and 4.79 percentage points</strong> and <strong>WER by 4.00 and 6.40 percentage points</strong> on the synthetic and captured Deep-TEMPEST datasets, respectively, compared with published results. PSNR, SSIM, and Edge-Jaccard scores were also higher.</p>
-        <p><strong>Current work:</strong> I am investigating poorly reconstructed images, including horizontal black bands that increase CER, and developing changes to the architecture and training loss, including possible attention-based mechanisms.</p>
+        <p>I implemented Autoencoder and DRUNet models for TEMPEST display image reconstruction and evaluated them using PSNR, SSIM, Edge-Jaccard, character error rate (CER), and word error rate (WER).</p>
+        <p>I trained DRUNet for 200 epochs on the synthetic and captured Deep-TEMPEST datasets. Compared with published results, the model reduced <strong>CER by 5.96 percentage points and WER by 4.00 percentage points</strong> on synthetic data. On captured data, the reductions were <strong>4.79 and 6.40 percentage points</strong>, respectively. PSNR, SSIM, and Edge-Jaccard scores were also higher.</p>
+        <p><strong>Current work:</strong> I am examining reconstruction failures, such as horizontal black bands that increase CER. I want to understand when better image-quality scores also mean better text recovery. I am developing changes to the model architecture and training loss and considering attention-based mechanisms.</p>
         <p class="supervisor"><strong>Supervisor:</strong> Dr. Zhenyu Zhao</p>
       </article>
     </section>
     <section class="section">
       <h2 class="section-heading">Previous research experience</h2>
-      <article class="entry">
+      <article class="entry" id="ut-research">
         <h3 class="entry-title">Undergraduate Research Assistant</h3>
         <div class="entry-meta">The University of Texas at Austin · Aug 2025 to Dec 2025 · Austin, TX</div>
-        <p>I adapted a Unity-based robot-navigation testbed with video tracking, trajectory overlays, and experiment playback to inspect motion across <strong>20+ navigation trials</strong>.</p>
-        <p>I compared video tracking and sensor logs with commanded motion to investigate differences between expected and observed behavior, and documented hardware and software issues during repeated trials.</p>
+        <p>I adapted a Unity-based robot-navigation testbed with video tracking, trajectory overlays, and experiment playback to examine robot motion across <strong>20+ navigation trials</strong>.</p>
+        <p>I compared video tracking and sensor logs with commanded motion to see how the robot’s actual behavior differed from the expected motion. I also documented hardware and software issues encountered during repeated trials.</p>
         <p class="supervisor"><strong>Supervisor:</strong> Prof. Fangzhou Xia</p>
       </article>
 
-      <article class="entry">
+      <article class="entry" id="urex">
         <h3 class="entry-title">Undergraduate Research Experience (UREx)</h3>
         <div class="entry-meta">National University of Singapore, Formula SAE · Aug 2024 to Dec 2024 · Singapore</div>
         <p>I designed and built a portable EV-charger enclosure using SolidWorks, reducing enclosure volume by <strong>approximately 33%</strong>. The enclosure incorporated a Battery Management System and an Emergency Stop mechanism.</p>

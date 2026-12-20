@@ -2,7 +2,6 @@
   const items = [
     ['home', 'index.html', 'Home'],
     ['research', 'research.html', 'Research'],
-    ['questions', 'questions.html', 'Questions I ask myself'],
     ['projects', 'projects.html', 'Projects'],
     ['experience', 'experience.html', 'Experience &amp; skills'],
     ['education', 'education.html', 'Education']
@@ -13,7 +12,6 @@
     const map = {
       'index.html': 'home',
       'research.html': 'research',
-      'questions.html': 'questions',
       'projects.html': 'projects',
       'experience.html': 'experience',
       'education.html': 'education'

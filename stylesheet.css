@@ -75,6 +75,15 @@ main.page-shell { padding: 54px 0 66px; }
   letter-spacing: -.015em;
 }
 
+/* Keep names at the same size and allow whole names to wrap on narrow screens. */
+.hero h1 .name-part { display: inline-block; white-space: nowrap; }
+.hero .name-pronunciation {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0 0 16px;
+}
+
 .hero-subtitle {
   margin: 0 0 19px;
   color: var(--muted);
@@ -244,9 +253,19 @@ main.page-shell { padding: 54px 0 66px; }
 .home-gallery .interest-photo img, .full-gallery .interest-photo img {
   object-fit: contain; background: var(--soft); aspect-ratio: 4 / 3;
 }
-.home-gallery .interest-photo img { max-height: 160px; }
-.full-gallery .interest-photo img { aspect-ratio: 4 / 3; }
+/* Set the tile geometry on the link, not on the intrinsic image height.
+   All original photographs remain fully visible within their tiles. */
 .photo-open { display: block; }
+.home-gallery .photo-open, .full-gallery .photo-open {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  width: 100%;
+}
+.home-gallery .photo-open { max-height: 160px; }
+.home-gallery .interest-photo img, .full-gallery .interest-photo img {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%; aspect-ratio: auto; object-fit: contain;
+}
 .photo-open:hover img, .photo-open:focus-visible img { outline: 2px solid var(--link); outline-offset: 2px; }
 .interest-photo figcaption { line-height: 1.4; }
 .visitor-tracking[hidden] { display: none !important; }
@@ -260,7 +279,7 @@ main.page-shell { padding: 54px 0 66px; }
 .gallery-dialog figure { margin:0; }
 @media (max-width: 680px) {
   .home-gallery, .full-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .home-gallery .interest-photo img { max-height: 135px; }
+  .home-gallery .photo-open { max-height: 135px; }
 }
 @media (max-width: 380px) { .home-gallery, .full-gallery { grid-template-columns: 1fr; } }
 
@@ -278,3 +297,20 @@ main.page-shell { padding: 54px 0 66px; }
 /* Restrained emphasis for labels, research outcomes and academic background. */
 main strong { font-weight: 650; }
 .supervisor strong { color: var(--text); }
+
+/* Second-round refinements: compact homepage rhythm and direct entry links. */
+main.home-page { padding-top: 38px; }
+.home-page .hero { margin-bottom: 35px; }
+.home-page .section { margin-bottom: 35px; }
+.home-page .section:last-child { margin-bottom: 0; }
+.home-page .interest-list { gap: 6px; }
+.entry-link { color: inherit; }
+.entry-link:hover, .entry-link:focus-visible { color: var(--link); text-decoration: underline; }
+.entry-link:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+[id] { scroll-margin-top: 16px; }
+@media (max-width: 680px) {
+  main.home-page { padding-top: 28px; }
+  .home-page .hero { margin-bottom: 32px; }
+  .home-page .section { margin-bottom: 34px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

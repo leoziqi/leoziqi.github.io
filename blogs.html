@@ -7,7 +7,7 @@
   <meta name="author" content="Ziqi Li">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Writing by Ziqi Li.">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="noindex, follow">
 
   <meta property="og:title" content="Blogs - Ziqi Li">
   <meta property="og:description" content="Writing by Ziqi Li.">
@@ -69,8 +69,7 @@
         console.error('Error loading blog posts:', error);
         document.getElementById('blog-posts-container').innerHTML = `
           <li class="coming-soon">
-            <h2>Coming Soon!</h2>
-            <p>Blog posts will appear here once you add them in <code>blog-data.js</code>.</p>
+            <p>Blog posts are currently unavailable.</p>
           </li>
         `;
       }

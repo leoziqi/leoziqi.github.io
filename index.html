@@ -66,7 +66,7 @@
   <div id="site-nav"></div>
 
 
-  <main class="page-shell">
+  <main class="page-shell home-page">
 
 
     <!-- Hero / About -->
@@ -75,22 +75,14 @@
       <div>
 
         <h1>
-          Ziqi Li
-          <span
-            style="
-              font-size: .62em;
-              font-weight: 400;
-              color: var(--muted);
-              white-space: nowrap;
-            "
-          >
-            (Leo Li)
-          </span>
+          <span class="name-part">Ziqi Li</span>
+          <span class="name-part">(Leo Li)</span>
         </h1>
+        <p class="name-pronunciation">Pronounced: Tsi-Chi Lee</p>
 
-        <p>Greetings! My name is Ziqi Li, a senior Electrical Engineering undergraduate at the <strong>National University of Singapore (NUS)</strong>.</p>
+        <p>Greetings! My name is Ziqi Li, but you can call me Leo. I am a senior studying electrical engineering at the <strong>National University of Singapore (NUS)</strong>. In fall 2025, I studied Electrical &amp; Computer Engineering (ECE) at <strong>The University of Texas at Austin</strong> as an exchange student.</p>
 
-        <p>My research interests lie in <strong>power and energy systems</strong>, <strong>renewable energy forecasting</strong>, and <strong>machine learning for energy systems</strong>. I am fortunate to be working under the supervision of <strong>Prof. Dipti Srinivasan</strong> at NUS, where my current research focuses on weather-aware multi-site renewable energy forecasting. I am particularly interested in understanding when improvements in forecasting accuracy translate into better decisions in power system operations.</p>
+        <p>I am interested in <strong>renewable energy forecasting</strong> and how <strong>machine learning</strong> can support <strong>power system operations</strong>. I have been fortunate enough to be supervised by Prof. Dipti Srinivasan on a weather-aware multi-site renewable energy forecasting project through the NUS Undergraduate Research Opportunities Programme (UROP). I study which satellite-derived weather features improve solar forecasts and whether those gains hold across sites and forecasting horizons. What interests me most is when a more accurate forecast leads to better operating decisions.</p>
 
         <p>I am a recipient of the <strong>Science &amp; Technology Scholarship</strong> and expect to graduate in May 2027 with <strong>Honours (Highest Distinction)</strong>.</p>
 
@@ -143,11 +135,72 @@
       </h2>
 
       <div class="interest-list">
-        <div><strong>Renewable energy forecasting:</strong> Solar and wind forecasting, weather-aware prediction, and time-series modeling.</div>
-        <div><strong>Power and energy systems:</strong> Renewable integration, power system planning, and operations.</div>
-        <div><strong>Machine learning for energy systems:</strong> Data-driven forecasting, robustness, and cross-site generalization.</div>
-        <div><strong>Smart grids:</strong> Data-driven methods for grid planning and operation.</div>
+        <div><strong>Renewable energy forecasting:</strong> Short-term solar and wind forecasting, satellite observations, and spatial and temporal weather information.</div>
+        <div><strong>Power and energy systems:</strong> Renewable energy integration, generation scheduling, reserve allocation, and network constraints.</div>
+        <div><strong>Machine learning for energy systems:</strong> Forecast reliability, learning from incomplete observations, and cross-site generalization.</div>
+        <div><strong>Smart grids:</strong> Data-driven methods for power system monitoring, planning, and operation.</div>
       </div>
+
+    </section>
+
+
+
+
+    <!-- Current Research -->
+    <section class="section" id="current-research">
+
+      <h2 class="section-heading">
+        Current research
+      </h2>
+
+
+      <article class="entry">
+
+        <h3 class="entry-title">
+          <a class="entry-link" href="research.html#urop">Weather-Aware Multi-Site Forecasting of Renewable Energy Generation
+          and Electrical Load Using Deep Learning</a>
+        </h3>
+
+        <div class="entry-meta">
+          NUS Undergraduate Research Opportunities Programme (UROP)
+          · Aug 2026 to present
+        </div>
+
+        <p>
+          I study which satellite-derived weather features improve short-term solar irradiance forecasts. In Area 1, adding changes in 21 × 21-pixel spatial means reduced one-hour <strong>MAE by 8.12% and RMSE by 5.46%</strong> relative to a Ridge baseline that already included current spatial means. I am now addressing gaps in satellite observations before extending the comparisons to more sites.
+        </p>
+
+        <p class="supervisor"><strong>Supervisor:</strong> Prof. Dipti Srinivasan</p>
+
+      </article>
+
+
+      <article class="entry">
+
+        <h3 class="entry-title">
+          <a class="entry-link" href="research.html#fyp">AI-Based Display Information Reconstruction from Invisible
+          Electromagnetic Leakage Signals</a>
+        </h3>
+
+        <div class="entry-meta">
+          NUS Final Year Project (FYP) · Aug 2026 to present
+        </div>
+
+        <p>
+          I evaluate deep learning models for reconstructing display images from electromagnetic leakage, using both image quality and text recognition metrics.
+        </p>
+
+        <p class="supervisor"><strong>Supervisor:</strong> Dr. Zhenyu Zhao</p>
+
+      </article>
+
+
+      <a
+        class="more-link"
+        href="research.html#current-research"
+      >
+        More about current research →
+      </a>
 
     </section>
 
@@ -163,76 +216,15 @@
       </ul>
     </section>
 
-    <!-- Current Research -->
-    <section class="section">
-
-      <h2 class="section-heading">
-        Current research
-      </h2>
-
-
-      <article class="entry">
-
-        <h3 class="entry-title">
-          Weather-Aware Multi-Site Forecasting of Renewable Energy Generation
-          and Electrical Load Using Deep Learning
-        </h3>
-
-        <div class="entry-meta">
-          NUS Undergraduate Research Opportunities Programme (UROP)
-          · Aug 2026 to present
-        </div>
-
-        <p>
-          Adding changes in 21 × 21-pixel satellite spatial means reduced Area 1 one-hour <strong>MAE by 8.12% and RMSE by 5.46%</strong> relative to a Ridge baseline that included current 21 × 21-pixel spatial means. I am now working on incomplete satellite observations and cross-site forecasting.
-        </p>
-
-        <p class="supervisor"><strong>Supervisor:</strong> Prof. Dipti Srinivasan</p>
-
-      </article>
-
-
-      <article class="entry">
-
-        <h3 class="entry-title">
-          AI-Based Display Information Reconstruction from Invisible
-          Electromagnetic Leakage Signals
-        </h3>
-
-        <div class="entry-meta">
-          NUS Final Year Project (FYP) · Aug 2026 to present
-        </div>
-
-        <p>
-          I evaluate deep-learning methods for display-image reconstruction from electromagnetic leakage, using image-quality and text-recognition metrics.
-        </p>
-
-        <p class="supervisor"><strong>Supervisor:</strong> Dr. Zhenyu Zhao</p>
-
-      </article>
-
-
-      <a
-        class="more-link"
-        href="research.html"
-      >
-        More about current research →
-      </a>
-
-    </section>
-
-
-
     <!-- Questions I ask myself -->
-    <section class="section">
+    <section class="section" id="questions">
       <h2 class="section-heading">Questions I ask myself</h2>
       <ul class="working-list">
-        <li>Does a more accurate renewable energy forecast necessarily lead to better power system operating decisions?</li>
-        <li>When does learning from other sites improve local renewable energy forecasts?</li>
-        <li>Which missing satellite observations matter most for forecasting reliability?</li>
-        <li>When does the dependence between forecast errors across renewable generation sites affect reserve scheduling?</li>
+        <li>When does a better forecast improve grid operations?</li>
+        <li>When does learning from neighboring sites help?</li>
+        <li>Which missing satellite observations matter most?</li>
+        <li>How do correlated forecast errors affect reserve scheduling?</li>
       </ul>
-      <a class="more-link" href="questions.html">Read my reflections →</a>
     </section>
 
     <!-- Selected Work -->
@@ -246,7 +238,7 @@
       <article class="entry">
 
         <h3 class="entry-title">
-          Short-Term Solar and Wind Energy Forecasting Using ML/DL
+          <a class="entry-link" href="projects.html#renewable-forecasting">Short-Term Solar and Wind Energy Forecasting Using ML/DL</a>
         </h3>
 
         <div class="entry-meta">
@@ -255,24 +247,22 @@
         </div>
 
         <p>
-          Developed and evaluated a multivariate forecasting pipeline for
-          two solar PV plants and one wind turbine using weather and SCADA
-          variables.
+          Our group built a multivariate forecasting pipeline for two solar PV plants and one wind turbine. On the data we tested, tree-based models outperformed some of the neural networks.
         </p>
 
       </article>
 
 
       <article class="entry">
-        <h3 class="entry-title">Transmission Network Expansion for 600 MW Wind Integration</h3>
+        <h3 class="entry-title"><a class="entry-link" href="projects.html#wind-integration">Transmission Network Expansion for 600 MW Wind Integration</a></h3>
         <div class="entry-meta">ECE369 Course Project · The University of Texas at Austin · Oct 2025 to Dec 2025</div>
-        <p>Designed a 161 kV transmission expansion plan that resolved <strong>128 identified N-1 violations</strong> in the modeled network and eliminated the identified thermal overloads.</p>
+        <p>I designed a 161 kV transmission expansion plan for a simulated wind integration study. The plan resolved all <strong>128 identified N-1 violations</strong> in the modeled network and eliminated the identified thermal overloads.</p>
       </article>
 
       <article class="entry">
 
         <h3 class="entry-title">
-          Electrical and Automation Intern
+          <a class="entry-link" href="experience.html#industrial">Electrical and Automation Intern</a>
         </h3>
 
         <div class="entry-meta">
@@ -280,7 +270,7 @@
         </div>
 
         <p>
-          Developed a Python pipeline for electricity meter data and analyzed historical consumption to identify abnormal usage and potential energy savings.
+          I developed a Python pipeline for electricity meter data, analyzed historical consumption, and organized meter charts into a Power BI dashboard that made the data easier to navigate.
         </p>
 
       </article>
@@ -310,7 +300,7 @@
     <section class="section">
       <h2 class="section-heading">Teaching</h2>
       <p class="teaching-quote">“I want to get better at making myself unnecessary.”</p>
-      <p>As a teaching assistant for <strong>IE5506 Portfolio Optimization and Engineering</strong> at NUS, I facilitated Python labs and prepared reusable examples so students could understand and adapt algorithms on their own.</p>
+      <p>As a teaching assistant for <strong>IE5506 Portfolio Optimization and Engineering</strong> at NUS, I facilitated Python labs and prepared teaching materials.</p>
       <a class="more-link" href="experience.html#teaching">More about teaching →</a>
     </section>
 
@@ -321,7 +311,7 @@
         Beyond academics
       </h2>
 
-      <p class="beyond-copy">Beyond academics, I enjoy classic cars, aviation, photography, and traveling.</p>
+      <p class="beyond-copy">I enjoy classic cars, aviation, photography, and traveling.</p>
       <div class="photo-grid home-gallery" aria-label="Photographs, newest first">
       <figure class="interest-photo">
         <a class="photo-open" href="photos/porsche-956-2026.jpeg" data-caption="Porsche 956, Changi Airport, Singapore (2026)">
